@@ -360,4 +360,4 @@ private fun WidgetContent(tasks: List<Triple<String, Boolean, Boolean>>) {
         Spacer(modifier = GlanceModifier.height(10.dp))
         tasks.forEach { (title, isDone, isBig) ->
             Row(modifier = GlanceModifier.fillMaxWidth().padding(vertical = 4.dp), verticalAlignment = Alignment.CenterVertically) {
-                GlanceText(if (isDone) "✓ " else if (isBig) "★ " else "• ", style 
+                GlanceText(if (isDone) "✓ " else if (isBig) "★ " else "• ", style)
